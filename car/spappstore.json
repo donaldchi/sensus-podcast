@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "donaldchi のPodcastアプリ",
+  "discoverable": false,
+  "apps": [
+    {
+      "id": "0x000000EA",
+      "name": "Podcast",
+      "version": "0.0.1",
+      "versionCode": 1,
+      "summary": "Podcast 車の確認用（非公式・試験版）",
+      "author": "donaldchi",
+      "url": "packages/0x000000EA-0.0.1.zip",
+      "size": 326768,
+      "sha256": "537dc0684503c0ada48cbc426b288b74095fb522ca23ae3b1cf3b75c4b67d97f",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
