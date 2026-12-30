@@ -6,17 +6,27 @@
     {
       "id": "0x000000EA",
       "name": "Podcast",
-      "version": "0.1.3",
-      "versionCode": 6,
-      "summary": "枠に番組名を表示、開いた枠に検索・続き・新着を追加。ポッドキャストを探して聴く（非公式・試験版・MP3のみ）",
+      "version": "0.1.4",
+      "versionCode": 7,
+      "summary": "枠に「番組を探す」ボタンを追加。ポッドキャストを探して聴く（非公式・試験版・MP3のみ）",
       "author": "donaldchi",
-      "url": "packages/0x000000EA-0.1.3.zip",
-      "size": 1038270,
-      "sha256": "61414fd8b1e3f646f8a89d64f75685976b53bca4b067f918c5e533de947a8e3c",
+      "url": "packages/0x000000EA-0.1.4.zip",
+      "size": 1038368,
+      "sha256": "f7ba0fcee2f610663425e9f5d4bc4683dc0917093d3efb8cbb009a80944cfef4",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "versionCode": 6,
+          "url": "packages/0x000000EA-0.1.3.zip",
+          "size": 1038270,
+          "sha256": "61414fd8b1e3f646f8a89d64f75685976b53bca4b067f918c5e533de947a8e3c",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2",
           "versionCode": 5,
