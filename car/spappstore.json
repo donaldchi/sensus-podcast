@@ -6,17 +6,27 @@
     {
       "id": "0x000000EA",
       "name": "Podcast",
-      "version": "0.0.2",
-      "versionCode": 2,
-      "summary": "Podcast 車の確認用（非公式・試験版）",
+      "version": "0.1.0",
+      "versionCode": 3,
+      "summary": "ポッドキャストを探して聴く（非公式・試験版・MP3のみ）",
       "author": "donaldchi",
-      "url": "packages/0x000000EA-0.0.2.zip",
-      "size": 328540,
-      "sha256": "5afffc4eb643b91d021b3dc82b076e75a620e5585bde121190a274c8f7ddb5bf",
+      "url": "packages/0x000000EA-0.1.0.zip",
+      "size": 1036649,
+      "sha256": "0b30465b538be0967b3e5b10582837a8823064d854293d339c41c380d2f0df7f",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.0.2",
+          "versionCode": 2,
+          "url": "packages/0x000000EA-0.0.2.zip",
+          "size": 328540,
+          "sha256": "5afffc4eb643b91d021b3dc82b076e75a620e5585bde121190a274c8f7ddb5bf",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.0.1",
           "versionCode": 1,
