@@ -1,49 +1,40 @@
-# Podcast for the Sensus（非公式・試験版）
+# Podcast for the Sensus
 
-Volvo の Sensus（IHU 3.2）で、日本語・韓国語・中国語のポッドキャストを探して聴く個人制作アプリです。
-Volvo Cars、番組の配信元とは関係ありません。
+An unofficial app for Volvo Sensus head units (IHU 3.2) that finds podcasts and plays them, for installing with [Homebrew (SPAppstore)](https://github.com/aaayd/SPAppstore).
+Not made or supported by Volvo Cars or by any publisher. Use it at your own risk. ([日本語](#日本語))
 
-0.1.0 は実車（XC90 2022、IHU 3.2）で、検索と再生が動きました。0.1.1 から 0.1.3 も実車で動いています。**0.1.4 はPC上のエミュレーターでは動作しましたが、実車ではまだ確認していません。** 使用は自己責任でお願いします。
+**0.2.0 has not been tried in a car yet**, only in an emulator on a PC, with real shows from the US, the UK, Germany, France and Sweden. Earlier versions, up to 0.1.3, run in one car (XC90 2022, IHU 3.2).
 
-0.1.4：開いた枠の検索欄を「番組を探す」ボタンに替え、全画面の「探す」画面を直接開きます（走行中は「全画面で開く」）。枠の上半分を押すと車が枠を閉じるため、全画面を開く場所を下半分だけにしました。
+New in 0.2.0:
+- The app is in English, or in Japanese: **Find → More…**
+- Shows from 38 countries, with topics in 15 languages. Three countries stay on the page for a quick change
+- Digits on the keyboard. Accents are not needed: "nyheter fran" finds "Nyheter från"
+- Shows whose addresses are very long, such as the BBC's, play
 
-0.1.3：ホーム画面の閉じた枠に、再生中の番組名を出します。開いた枠には、再生位置、次の話、番組名の検索、速さ、スリープタイマー、続きと新着を加えました。
+## Installing
+In Homebrew: **Repositories → Add repository**, and type `github.com/donaldchi/sensus-podcast/tree/main/car`. If the app was running during an update, the new version is there after a restart of the unit.
 
-0.1.2：ホームと検索結果の画面に「番組名で検索」を加え、番組名に検索語が入っている番組を先頭に並べます。
+## What it does
+- Finds shows by name, publisher or topic, in Apple's list of podcasts. Chinese can be typed in pinyin; Japanese and Korean have keys of their own
+- Follows shows and says what is new; goes on where you stopped; -15 and +30 seconds, 0.8 to 2 times the speed, the next episode by itself, a sleep timer
+- Goes on playing behind the home screen, and has its keys in the open tile
+- Pauses when the radio or a call takes the sound. It does not start again by itself
 
-0.1.1：検索結果を100件までに増やし、接続できない配信元の番組を後ろに回しました。再生の始めの一瞬の途切れを防ぎます。
+## What it does not do yet
+- **It plays MP3 only.** Shows in AAC can be opened, but not played
+- Some publishers send their sound without encryption (http), which the car often refuses. The BBC's may be among them
+- It does not know whether the car drives, so the page stays the same. Please look for shows and type only while parked
 
-## インストール
+## What it sends and keeps
+- What you look for goes to Apple (itunes.apple.com); shows, sound and pictures are asked for from their publishers. The beginning of an episode that you are likely to choose is loaded ahead, which a publisher may count as a play
+- The shows you follow, where you stopped and what you looked for stay in the car. The log (`\HDD3\homebrew\logs\Podcast`) has no names, addresses or words that were looked for
 
-1. 車に [Homebrew（SPAppstore）](https://github.com/aaayd/SPAppstore) が入っていることが前提です
-2. Homebrewの **Repositories** → **Add repository** に次を入力します
+## Licence
+For noncommercial use only, as it uses code of SPAppstore: [LICENSE.md](LICENSE.md), [NOTICE.md](NOTICE.md).
 
-       github.com/donaldchi/sensus-podcast/tree/main/car
+## 日本語
+Volvo の Sensus（IHU 3.2）でポッドキャストを探して聴く、非公式の個人制作アプリです。0.2.0 は実車では未確認です。
 
-3. **Podcast** を選んでインストールし、ホーム画面のタイルから開きます。更新のときにアプリが動いていた場合、新しい版は車の再起動後に有効になります
-
-番組探しや文字の入力は停車中に行ってください。
-
-## できること
-
-- 話題のボタンか文字で番組を探す（中国語はピンインから漢字に変換）、購読、新着の表示
-- 続きから再生、−15秒／＋30秒、0.8〜2倍速、次の話へ自動で進む、スリープタイマー
-- ホーム画面に戻っても再生を続け、開いた枠の中でも操作できる
-- ラジオや電話に音が切り替わったら一時停止する（自動では再開しません）
-
-## まだできないこと
-
-- **再生できるのはMP3の番組だけです。** 喜马拉雅などAACの番組は、一覧は開けますが再生できません
-- 韓国語の検索に多く出る `pod.ssenhosting.com` の番組は開けません。車が許さない `http://` だけの配信元で、PCからも404でした（2026-12-30）
-- 走行中かどうかは車から取っていないので、走行中も画面は変わりません
-
-## 通信と記録
-
-- 検索語はApple（itunes.apple.com）へ、番組情報・音声・画像の要求は各配信元へ送ります
-- 次に選ばれそうな話の冒頭を先に読み込みます。聴かなくても、配信元の再生数に入ることがあります
-- 購読、聴いた位置、検索の履歴は車の中に保存します
-- 動作ログ（`\HDD3\homebrew\logs\Podcast`）には、番組名・URL・検索語を書きません
-
-## ライセンス
-
-[SPAppstore](https://github.com/aaayd/SPAppstore) のコードを使っているため、**非商用限定**です（[LICENSE.md](LICENSE.md)、[NOTICE.md](NOTICE.md)）。
+- 画面は英語と日本語を **Find → More…（探す → ほか…）** で切り替えられます。0.1.x から更新した場合は、日本語のままです
+- 38か国の番組を探せます。よく使う3か国は「探す」の画面で切り替えられます
+- 再生できるのは MP3 の番組だけです。番組探しや文字の入力は停車中に行ってください

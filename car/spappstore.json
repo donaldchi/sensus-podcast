@@ -6,17 +6,27 @@
     {
       "id": "0x000000EA",
       "name": "Podcast",
-      "version": "0.1.4",
-      "versionCode": 7,
-      "summary": "枠に「番組を探す」ボタンを追加。ポッドキャストを探して聴く（非公式・試験版・MP3のみ）",
+      "version": "0.2.0",
+      "versionCode": 8,
+      "summary": "Finds and plays podcasts from 38 countries, in English or Japanese (unofficial, on trial, MP3 only)",
       "author": "donaldchi",
-      "url": "packages/0x000000EA-0.1.4.zip",
-      "size": 1038368,
-      "sha256": "f7ba0fcee2f610663425e9f5d4bc4683dc0917093d3efb8cbb009a80944cfef4",
+      "url": "packages/0x000000EA-0.2.0.zip",
+      "size": 1042334,
+      "sha256": "8fdfd9026f745d40a3193211e797912319c80d927f2b4deefe481c5dd0d9722a",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.4",
+          "versionCode": 7,
+          "url": "packages/0x000000EA-0.1.4.zip",
+          "size": 1038368,
+          "sha256": "f7ba0fcee2f610663425e9f5d4bc4683dc0917093d3efb8cbb009a80944cfef4",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.3",
           "versionCode": 6,
